@@ -1,0 +1,18 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.fadawang_venv/
+venv/
+
+# WorkBuddy 项目内部数据
+.workbuddy/
+
+# 临时文件
+*.tmp
+~$*
