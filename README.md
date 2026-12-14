@@ -55,7 +55,6 @@
 | 根目录 `*.md`  | 38 份最终 Markdown（交付数据）  |
 | `README.md` | 本文件                    |
 | `脱敏规则设计.md` | 脱敏与清洗的详细规则、实测记录        |
-| `作业要求.md`   | 原始要求文档存档               |
 
 脚本：`fetch_fadawang.py`（采集）、`clean_format.py`（清洗）、`convert_to_md.py`（转换）、`check_desensitize.py`（脱敏结果只读核对）。  
 启动器：`启动法答网下载器.command`、`启动格式清理器.command`（macOS 双击运行，共用虚拟环境 `~/.fadawang_venv`）。
